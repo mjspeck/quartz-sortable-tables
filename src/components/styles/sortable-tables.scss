@@ -1,0 +1,28 @@
+th.sortable-th {
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+}
+
+th.sortable-th::after {
+  content: "↕";
+  display: inline-block;
+  margin-left: 0.35em;
+  font-size: 0.8em;
+  color: var(--gray);
+}
+
+th.sortable-th[aria-sort="ascending"]::after {
+  content: "▲";
+  color: var(--secondary);
+}
+
+th.sortable-th[aria-sort="descending"]::after {
+  content: "▼";
+  color: var(--secondary);
+}
+
+th.sortable-th:focus-visible {
+  outline: 2px solid var(--secondary);
+  outline-offset: -2px;
+}
